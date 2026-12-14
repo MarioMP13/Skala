@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0e1014">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="Seguimiento de entrenamientos de escalada">
+  <title>Gradear</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" type="image/png" href="icons/icon-192.png">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <h1 id="view-title">Calendario</h1>
+    <div id="topbar-actions" class="topbar-actions"></div>
+  </header>
+
+  <main id="view"></main>
+
+  <div id="draft-bar" class="draft-bar"></div>
+
+  <button id="fab" class="fab" aria-label="Registrar sesión"></button>
+
+  <nav class="tabbar">
+    <button data-view="calendario" class="active"><span data-icon="calendar"></span>Calendario</button>
+    <button data-view="bloques"><span data-icon="mountain"></span>Bloques</button>
+    <button data-view="progreso"><span data-icon="chart"></span>Progreso</button>
+    <button data-view="ajustes"><span data-icon="sliders"></span>Ajustes</button>
+  </nav>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/store.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/charts.js"></script>
+  <script src="js/views/calendario.js"></script>
+  <script src="js/views/sesion.js"></script>
+  <script src="js/views/bloques.js"></script>
+  <script src="js/views/progreso.js"></script>
+  <script src="js/views/ajustes.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
